@@ -1,0 +1,29 @@
+# Unreal Engine Generated Folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.cache
+*.log
+
+# Build Files
+*.pdb
+*.obj
+*.tlog
+*.dll
+*.exe
+
+# UE Specific Temporary Files
+*.iobj
+*.ipdb
+*.VC.db
+*.vscode/
+
